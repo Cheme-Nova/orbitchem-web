@@ -1,6 +1,6 @@
 # OrbitChem™ Web — Next.js Frontend
 
-**OrbitChem™** space material intelligence platform — Next.js 14 frontend, wired to the FastAPI backend at [Cheme-Nova/OrbitChem](https://github.com/Cheme-Nova/OrbitChem).
+**OrbitChem™** space material intelligence platform — Next.js 14 frontend, wired to the OrbitChem FastAPI backend (private repo; public API hosted at [chemenovausa-orbitchem.hf.space](https://chemenovausa-orbitchem.hf.space)). Product page: [chemenova.com/orbitchem](https://chemenova.com/orbitchem).
 
 ## Stack
 - **Next.js 14** App Router · TypeScript · Tailwind CSS · Recharts
